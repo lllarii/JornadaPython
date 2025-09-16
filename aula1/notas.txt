@@ -1,0 +1,32 @@
+# Passo 1: Entrar no sistema da empresa 
+    # https://dlp.hashtagtreinamentos.com/python/intensivao/login
+
+#biblioteca  pyautogui permite controlar mouse e teclado com o código, automatizando o que seria feito com eles
+# .press("tecla") digita o nome de uma tecla q quero apertar
+# .write("texto que quero escrever")
+# .hotkey é para apertar combinação de teclas tipo ctrl+c
+# delay entre comandos: a linguagem executa os comandos muito rapido, mas o computador precisa de tempo pra fazer as coisas e as vezes uma ação precisa ser terminada pra outra começar, entao avisa o codigo para ele esperar microsegundos pro computador executar o comando e carregar antes de ir pro pro proximo
+# pra configurar o tempo entre comandos, escreve o .PAUSE (define configuração da biblioteca) e diz que entre todos os comandos, vai pausar 1segundo
+# ja o time.sleep espera os 3 segundos exatamente no ponto em que ele está antes de ir pro proximo comando
+
+# .click para clicar
+# .position diz onde o mouse está na tela qnd o cod é executado; pra ver a informação coloca o PRINT no inicio ele gera o x e y do local
+# pra selecionar exatamente o campo de email por exemplo, na primeira execuçao, eu posiciono o meu mouse na tela pra copiar a posição (coloco 5 seg de sleep pra mudar de aba) e coloco dentro do .click e ai depois da pra ir mudando pros campos seguintes apertando .press tab
+# .scroll rola a tela, numero alto faz ele rolar o maximo q conseguir pra cima ou pra baixo pra garantir q vai pro iniico ou fim e recomeçar a trabalhar nos campos
+
+
+#pacote pandas é usado pra importar base de dados
+# .read serve para ler as informações do arquivo
+# cria variavel pra receber as informações lidas e armazenar ex.: tabela = pandas.read_csv("arquivo.csv" ou caminho do arquivo se estiver em outra pasta)
+
+#projetos de python costuma usar arquivo .py mesmo, usa o print pra mostrar
+# arquivos .pynb indica notebook python, mais usado em projetos de dados e la tem o comando display pra mostrar na tela
+
+#trabalhou criando uma variavel pra cada coluna da tabela q vai receber o q sera digitado no campo depois com o comando write (passando de campo com o tab)
+#preciso pegar as informações percorrendo todas as linhas da tabela, seguindo o index delas; e ai caminha pela tabela usando o metodo loc pra ir em cada campo da tabela
+#assim a celula vira 'codigo =tabela.loc[linha,"nome da coluna"]; linha coloca no laço for pra ir rodando com o index
+#str converte conteudo da variavel em string
+
+#sempre pense nos movimentos q vc precisa fazer pela primeira vez, sequencia de passos, de clicar, digitar, rolar a tela, pra criar automatização
+
+#colocar mouse no canto superior esquerdo e esperar faz pausar automatização
